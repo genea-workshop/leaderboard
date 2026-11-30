@@ -104,6 +104,7 @@ export const LEADERBOARD_DATA: LeaderboardEntry[] = [
     speechGestureAlignmentPercentage: 51.8,
     speechGestureAlignmentPercentageCI: [48.1, 55.5],
     websiteUrl: modelWebsites['FMDiT-Seamless'],
+    isNewSubmission: true,
   },
   {
     rank: 7,
@@ -113,6 +114,7 @@ export const LEADERBOARD_DATA: LeaderboardEntry[] = [
     speechGestureAlignmentPercentage: 54.2,
     speechGestureAlignmentPercentageCI: [51.0, 57.6],
     websiteUrl: modelWebsites['FMDiT-BEAT2'],
+    isNewSubmission: true,
   },
   {
     rank: 8,

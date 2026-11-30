@@ -31,10 +31,10 @@ const CustomizedLabel: React.FC<any> = (props) => {
   switch (modelName) {
     case 'RAG-Gesture':
       dy = 28;
-      dx = -81;
+      dx = -87;
       break;
     case 'Semantic Gesticulator':
-      dy = 28;
+      dy = 38;
       dx = -130;
       break;
     case 'HoloGest':
@@ -42,12 +42,23 @@ const CustomizedLabel: React.FC<any> = (props) => {
       break;
     case 'ConvoFusion':
       dy = -10;
+      dx = 12;
       break;
     case 'Seamless':
       dy = -10;
+      dx = -70;
       break;
     case 'Motion capture':
+      dy = 25;
+      dx = 10;
+      break;
+    case 'FMDiT-BEAT2':
+      dy = -25;
+      dx = 10;
+      break;
+    case 'FMDiT-Seamless':
       dy = 30;
+      dx = 10;
       break;
   }
 
@@ -77,7 +88,7 @@ const CustomizedDot: React.FC<any> = (props) => {
 
 
 const ScatterPlot: React.FC<ScatterPlotProps> = ({ data, showCI }) => {
-  const eloDomain = [635, 1200];
+  const eloDomain = [635, 1205];
   const alignmentDomain = [35, 80];
 
   // Pre-process data to provide asymmetric error values, which is more robust.

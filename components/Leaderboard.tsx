@@ -107,6 +107,7 @@ const LeaderboardTable: React.FC<{
                     <span className="font-bold">{entry.modelName}</span>
                     {entry.venue && entry.year && <span className="ml-2 text-xs text-brand-text-muted">[{entry.venue} {entry.year}]</span>}
                     {isMotionCapture && <span className="ml-2 text-xs font-medium text-amber-800 bg-amber-200 px-2 py-0.5 rounded-full align-middle">REFERENCE</span>}
+                    {entry.isNewSubmission && <span className="ml-2 text-xs font-medium text-green-800 bg-green-100 px-2 py-0.5 rounded-full align-middle">NEW SUBMISSION</span>}
                   </div>
                   {modelCodeRepos[entry.modelName] && (
                     <a

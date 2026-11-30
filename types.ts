@@ -10,6 +10,7 @@ export interface LeaderboardEntry {
   trainingHours?: number;
   venue?: string;
   year?: number;
+  isNewSubmission?: boolean;
 }
 
 export interface AutomatedEvaluationEntry {
